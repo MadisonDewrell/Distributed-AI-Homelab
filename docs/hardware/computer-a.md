@@ -8,6 +8,7 @@ The workstation serves as an experimental and learning device for evaluating loc
 
 ## 2. Hardware Specifications
 
+| Component | Specification |
 |---|---|
 | CPU | AMD Ryzen 9 7950X |
 | CPU Architecture | Zen 4 |
@@ -19,21 +20,17 @@ The workstation serves as an experimental and learning device for evaluating loc
 | Motherboard | MSI MAG X670E Tomahawk WiFi |
 | RAM | Corsair Vengeance RGB DDR5 White |
 | RAM Part Number | CMH64GX5M2B6000C30 |
-| RAM Capacity | 64 GB (2 × 32 GB) |
+| RAM Capacity | 64 GB (2 x 32 GB) |
 | RAM Rated Speed | 6000 MT/s |
 | RAM Configured Speed | 4800 MT/s |
 | RAM Rated CAS Latency | CL30 |
-| Memory Configuration | Two DDR5 DIMMs |TB NVMe SSD |
+| Primary Storage | Samsung 990 EVO Plus 2 TB NVMe SSD |
 | Power Supply | Corsair RM850e (2025), White |
 | PSU Capacity | 850 W |
 | PSU Efficiency | Cybenetics Gold |
 | PSU Standard | ATX 3.1 / PCIe 5.1 Ready |
-| PSU Cabling | Fully Modular |
 | CPU Cooler | MSI MPG CORELIQUID P22 360 White |
-| Cooling Type | All-in-One Liquid Cooling |
 | Radiator Size | 360 mm |
-| Cooler Display | 2.1-inch LCD, 540 × 540 |
-| Radiator Fans | 3 × CycloBlade 7 ARGB |
 | Case | TRYX FLOVA ATX, Pink |
 | Case Cooling | Integrated Cross-Flow Fan |
 | Operating System | Windows 11 |
