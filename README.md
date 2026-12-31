@@ -1,7 +1,7 @@
 # Distributed-AI-Homelab
 A self-hosted computing environment for local AI inference, distributed services, hardware benchmarking, and centralized infrastructure management through custom web dashboard.
 
-#Goals
+# Goals
 
 Design and deploy a computing environment with multiple devices.
 Host and benchmark large language models locally.
@@ -10,7 +10,7 @@ Maintain a centralized web-based infrastructure management dashboard.
 Implement distributed service deployment and workload overview.
 Support future FPGA-based AI acceleration and generative media workloads.
 
-#To-Do
+# To-Do
 
 Project Roadmap
 Primary compute workstation assembly
