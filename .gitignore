@@ -1,0 +1,44 @@
+# Environment variables and credentials
+.env
+.env.*
+!.env.example
+secrets/
+*.pem
+*.key
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+
+# Local databases and personal data
+*.db
+*.sqlite
+*.sqlite3
+private/
+data/private/
+
+# AI model weights
+models/
+*.gguf
+*.safetensors
+*.pt
+*.pth
+
+# Generated media
+outputs/
+renders/
+
+# Local configuration
+config.local.*
+*.log
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Editor files
+.vscode/
+.idea/
